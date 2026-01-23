@@ -1,0 +1,24 @@
+{
+  "DIC_EXPRESSAO" : [ {
+    "$operation" : "DELETE",
+    "DT_ATUALIZACAO_NREC" : "23/01/2026 11:50:32",
+    "DIC_EXPRESSAO_IDIOMA" : [ {
+      "$operation" : "DELETE",
+      "DT_ATUALIZACAO_NREC" : "23/01/2026 11:50:32",
+      "DS_LOCALE" : "pt_BR",
+      "DS_IDIOMA" : "pt",
+      "NR_SEQUENCIA" : "1147443",
+      "NM_USUARIO" : "ejsilva",
+      "NM_USUARIO_NREC" : "ejsilva",
+      "CD_EXPRESSAO" : "1147443",
+      "DS_EXPRESSAO" : "Condi\u00e7\u00f5es de uso para CMDK",
+      "DS_LAYER" : "CORE.CMDK_LTDA",
+      "DT_ATUALIZACAO" : "23/01/2026 11:50:32"
+    } ],
+    "DS_GLOSSARIO" : "Condi\u00e7\u00f5es de uso para CMDK",
+    "NM_USUARIO" : "ejsilva",
+    "NM_USUARIO_NREC" : "ejsilva",
+    "CD_EXPRESSAO" : "1147443",
+    "DT_ATUALIZACAO" : "23/01/2026 11:50:32"
+  } ]
+}
